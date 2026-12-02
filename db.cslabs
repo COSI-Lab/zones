@@ -1,6 +1,6 @@
 $TTL 1h
 @                       IN SOA  taltres.cslabs.clarkson.edu. cosi.clarkson.edu. (
-                                287     ; serial
+                                288     ; serial
                                 1d      ; refresh
                                 2h      ; retry
                                 1w      ; expire
@@ -85,11 +85,11 @@ norm                    IN AAAA         2605:6480:c051:0303::1
 dns1                    IN CNAME        taltres
 dns2                    IN CNAME        taltres
 
-talks                   IN CNAME        tiamat
+talks                   IN CNAME        websrv
 book                    IN CNAME        websrv
 docs                    IN CNAME        websrv
 undocs                  IN CNAME        tiamat
-fsu                     IN CNAME        tiamat
+fsu                     IN CNAME        websrv
 slides                  IN CNAME        websrv
 carlone-capstone        IN CNAME        tiamat
 
