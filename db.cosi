@@ -1,6 +1,6 @@
 $TTL 1h
 @                       IN SOA  taltres.cslabs.clarkson.edu. cosi.clarkson.edu. (
-                                286     ; serial
+                                287     ; serial
                                 1d      ; refresh
                                 2h      ; retry
                                 1w      ; expire
@@ -55,8 +55,9 @@ fcolo                   IN A            128.153.145.20
 fhill                   IN A            128.153.145.21
 wallace                 IN A            128.153.145.38
 gromit                  IN A            128.153.145.39
+@                       IN A            128.153.145.40 ; we can't have a CNAME here sadly
+websrv                  IN A            128.153.145.40
 tiamat                  IN A            128.153.145.41
-@                       IN A            128.153.145.41 ; we can't have a CNAME here sadly
 bahamut                 IN A            128.153.145.42
 garrat                  IN A            128.153.145.43
 beaker                  IN A            128.153.145.46
@@ -85,12 +86,11 @@ dns1                    IN CNAME        taltres
 dns2                    IN CNAME        taltres
 
 talks                   IN CNAME        tiamat
-book                    IN CNAME        tiamat
-book2                   IN CNAME        bahamut
-docs                    IN CNAME        tiamat
+book                    IN CNAME        websrv
+docs                    IN CNAME        websrv
 undocs                  IN CNAME        tiamat
 fsu                     IN CNAME        tiamat
-slides                  IN CNAME        tiamat
+slides                  IN CNAME        websrv
 carlone-capstone        IN CNAME        tiamat
 
 registry                IN CNAME        git
